@@ -3,7 +3,7 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { loginSchema, type LoginInput } from '@fixitag/shared';
 import { useAdminAuthStore } from '../stores/authStore';
-import { loginAdmin } from '../services/firebase';
+import { loginAdmin } from '../lib/firebase';
 import { cn } from '../lib/utils';
 
 export default function LoginPage() {

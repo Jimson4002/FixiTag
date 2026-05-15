@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { useAdminAuthStore } from './stores/authStore';
-import { onAdminAuthChange } from './services/firebase';
+import { onAdminAuthChange } from './lib/firebase';
 import AdminLayout from './pages/AdminLayout';
 import LoginPage from './pages/LoginPage';
 import DashboardPage from './pages/DashboardPage';

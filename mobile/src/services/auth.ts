@@ -6,13 +6,12 @@ import {
   createUserWithEmailAndPassword,
   signOut,
   updateProfile,
-  sendEmailVerification,
   User as FirebaseUser,
 } from 'firebase/auth';
-import { getApp } from 'firebase/app';
 import ReactNativeAsyncStorage from '@react-native-async-storage/async-storage';
 import type { User, UserRole, ClientProfile, HandymanProfile } from '@fixitag/shared';
 import { COLLECTIONS } from '@fixitag/shared';
+import { getFirebaseApp } from './firebase';
 import { db } from './firestore';
 import { doc, getDoc, setDoc, serverTimestamp } from 'firebase/firestore';
 
@@ -20,7 +19,7 @@ let auth: ReturnType<typeof initializeAuth>;
 
 export function getAuth() {
   if (!auth) {
-    auth = initializeAuth(getApp(), {
+    auth = initializeAuth(getFirebaseApp(), {
       persistence: getReactNativePersistence(ReactNativeAsyncStorage),
     });
   }

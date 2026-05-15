@@ -77,3 +77,19 @@ export const NOTIFICATION_TYPE = {
 } as const;
 
 export type NotificationType = (typeof NOTIFICATION_TYPE)[keyof typeof NOTIFICATION_TYPE];
+
+export const COLLECTIONS = {
+  USERS: 'users',
+  CLIENT_PROFILES: 'clientProfiles',
+  HANDYMAN_PROFILES: 'handymanProfiles',
+  ADMIN_PROFILES: 'adminProfiles',
+  CATEGORIES: 'categories',
+  SKILLS: 'skills',
+  SCHEDULES: 'schedules',
+  UNAVAILABLE_BLOCKS: 'unavailableBlocks',
+  SERVICE_REQUESTS: 'serviceRequests',
+  TRANSACTIONS: 'transactions',
+  FEEDBACK: 'feedback',
+  MESSAGES: 'messages',
+  NOTIFICATIONS: 'notifications',
+} as const;

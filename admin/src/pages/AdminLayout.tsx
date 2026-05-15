@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Outlet, useNavigate, useLocation } from 'react-router-dom';
 import { useAdminAuthStore } from '../stores/authStore';
-import { logoutAdmin } from '../services/firebase';
+import { logoutAdmin } from '../lib/firebase';
 import { cn } from '../lib/utils';
 
 const navigation = [
