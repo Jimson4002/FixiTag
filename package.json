@@ -1,0 +1,16 @@
+{
+  "name": "fixitag",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "mobile",
+    "admin"
+  ],
+  "scripts": {
+    "mobile": "npm run --workspace=mobile",
+    "admin": "npm run --workspace=admin",
+    "shared": "npm run --workspace=@fixitag/shared",
+    "lint": "npm run lint --workspaces --if-present"
+  }
+}

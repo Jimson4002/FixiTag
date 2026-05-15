@@ -1,0 +1,15 @@
+import { View, Text, ScrollView } from 'react-native';
+
+export default function HandymanJobsScreen() {
+  return (
+    <ScrollView className="flex-1 bg-white" contentContainerClassName="px-4 pt-4 pb-8">
+      <Text className="text-xl font-bold text-gray-900 mb-4">My Jobs</Text>
+      <View className="bg-gray-50 rounded-xl p-6 items-center">
+        <Text className="text-gray-400">No jobs yet.</Text>
+        <Text className="text-gray-400 text-sm mt-1">
+          Accepted jobs will appear here.
+        </Text>
+      </View>
+    </ScrollView>
+  );
+}
